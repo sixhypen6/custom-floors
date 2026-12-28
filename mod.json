@@ -1,0 +1,16 @@
+{
+  "id": "custom-floors",
+  "name": "CUSTOM FLOORS",
+  "author": "runegunmodloader · built-in",
+  "description": "Framework for custom side-floors: generic warden AI, floor painters, wave extras, and demo floors.",
+  "version": 1,
+  "repo": "https://github.com/sixhypen6/custom-floors",
+  "glyph": "▦",
+  "color": "#e0a86b",
+  "tags": [
+    "gameplay",
+    "framework",
+    "floors"
+  ],
+  "coopRequired": true
+}
