@@ -15,20 +15,18 @@
      · demonstration floors (incl. the enemy-less Quiet Gallery and a
        floor that is just a white room), and a `customfloor` command.
 
-   A floor mod is then just:
+   A floor mod is then just a call from its scripts/main.js:
 
-     ModAPI.registerBundled({ id: "my-mod", … }, function (ModAPI) {
-       ModAPI.registerCustomFloor({
-         id: "ember-foundry", name: "THE EMBER FOUNDRY",
-         boss: "THE FOUNDRY HEART", wallGlow: "#ff8a3d",
-         hazards: 5, hazardType: "lava", newEnemy: "cinder",
-         genericAI: { minions: [["cinder", 2]] },
-         draw(g, env) { ModAPI.floorPainters.cracks(g, env, { glow: "#ff5e2e" }); },
-       });
-       // …and wherever it likes: ModAPI.enterCustomFloor("my-mod:ember-foundry")
+     ModAPI.registerCustomFloor({
+       id: "ember-foundry", name: "THE EMBER FOUNDRY",
+       boss: "THE FOUNDRY HEART", wallGlow: "#ff8a3d",
+       hazards: 5, hazardType: "lava", newEnemy: "cinder",
+       genericAI: { minions: [["cinder", 2]] },
+       draw(g, env) { ModAPI.floorPainters.cracks(g, env, { glow: "#ff5e2e" }); },
      });
+     // …and wherever it likes: ModAPI.enterCustomFloor("my-mod:ember-foundry")
 
-   See mods/custom-floors/README.md for the full definition reference.
+   See README.md in this repository for the full definition reference.
    ========================================================= */
 (function () {
   "use strict";
